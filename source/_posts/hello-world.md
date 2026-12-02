@@ -1,5 +1,6 @@
 ---
 title: Hello World
+date: 2025-08-25 13:18:35
 description: 网站梦的开始~
 tags: [梦开始的地方]
 cover: /img/golang.jpg
