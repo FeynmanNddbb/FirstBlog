@@ -107,12 +107,6 @@ aplayer:
 
 # Deployment
 ## Docs: https://hexo.io/docs/one-command-deployment
-deploy:
-  type: git
-  repo: https://github.com/FeynmanNddbb/FirstBlog
-  branch: main   # 如果你仓库的默认分支是 master 就写 master
-
-
 search:
   path: search.xml
   field: post
