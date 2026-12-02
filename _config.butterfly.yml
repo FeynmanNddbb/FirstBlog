@@ -1050,7 +1050,7 @@ css_prefix: true
 inject:
   head:
     - <link rel="stylesheet" href="/css/custom.css">
-    - <script>var meting_api='https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r'</script>
+    - <script>var meting_api='https://mapi.lovecode.xin/meting/?server=:server&type=:type&id=:id&r=:r'</script>
     - <div class="aplayer aplayer-fixed" data-id="18446707288" data-autoplay="true" data-server="netease" data-type="playlist" data-fixed="true" data-theme="#49b1f5" data-order="random"></div>
 
 # CDN Settings
