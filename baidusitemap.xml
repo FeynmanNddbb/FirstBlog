@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://blog.lovecode.xin/2025/08/25/hello-world/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
     <loc>https://blog.lovecode.xin/2026/03/24/%E9%87%8F%E5%8C%96%E4%BA%A4%E6%98%93%E9%A1%BB%E7%9F%A5/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
@@ -110,10 +114,6 @@
   </url>
   <url>
     <loc>https://blog.lovecode.xin/2025/08/25/hexo%E7%9A%84%E9%85%8D%E7%BD%AE%E5%92%8C%E5%88%9D%E5%A7%8B%E5%8C%96/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://blog.lovecode.xin/2026/12/02/hello-world/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
