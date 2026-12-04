@@ -170,7 +170,7 @@ subtitle:
   source: false #名言
   # If you close the typewriter effect, the subtitle will only show the first line of sub
   sub:
-    - Fail and Try
+    - 发现问题然后解决问题，学习、生活、工作都是这样
 # Article layout on the homepage
 # 1: Cover on the left, info on the right
 # 2: Cover on the right, info on the left
