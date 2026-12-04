@@ -1,10 +1,11 @@
 ---
-title: PyTorch学习笔记第二期
+title: AI Infra 学习笔记第二期（Pytorch）
 date: 2026-12-03 14:24:19
+permalink: 2026/12/03/pytorch-learning-notes-second/
 tags:
   - AI
 categories:
-  - 学习
+  - AI Infra
 description: 从模型定义到MNIST训练，梳理PyTorch基础流程。
 cover: /img/pytorch-learning-notes-second-cover.png
 ---
