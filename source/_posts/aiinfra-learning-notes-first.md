@@ -1,10 +1,11 @@
 ---
-title: PyTorch学习笔记第一期
+title: AI Infra 学习笔记第一期（Pytorch）
 date: 2026-12-02 18:01:28
+permalink: 2026/12/02/pytorch-learning-notes-first/
 tags:
   - AI
 categories:
-  - 学习
+  - AI Infra
 description: 从张量创建到自动求导，串起PyTorch入门训练流程。
 cover: /img/pytorch-learning-notes-first-cover.png
 ---

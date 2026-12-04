@@ -1,10 +1,11 @@
 ---
-title: GPU学习笔记第一期
+title: AI Infra 学习笔记第三期（GPU）
 date: 2026-12-04 15:20:35
+permalink: 2026/12/04/gpu-learning-notes-first/
 tags:
   - CUDA
 categories:
-  - 学习
+  - AI Infra
 description: 从并行计算、显存带宽和CUDA线程模型理解GPU。
 cover: /img/gpu-learning-notes-first-cover.png
 ---
